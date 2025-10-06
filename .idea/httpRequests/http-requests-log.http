@@ -1,0 +1,15 @@
+POST http://localhost:8080/addressbooks
+Content-Type: application/json
+Content-Length: 31
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "My Address Book"
+}
+
+<> 2024-10-07T133743.200.json
+
+###
+
